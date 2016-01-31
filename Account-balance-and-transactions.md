@@ -35,7 +35,7 @@ An email is sent to the recipient with the following information:
 
 > -19.90 	Lastschrift 	January 25, 2016 	A2432122990100992929929
 
-> The total expense in this week were 20 euro.
+> The total expenses in this week were 20 euro.
 
 > Best wishes,
 
