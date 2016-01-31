@@ -30,8 +30,13 @@ There are two properties files
 An email is sent to the recipient with the following information:
 
 > Hi,
+
 > your current balance is 3250 euro.
+
 > -19.90 	Lastschrift 	January 25, 2016 	A2432122990100992929929
+
 > The total expense in this week were 20 euro.
+
 > Best wishes,
+
 > your stupid finance advisor 
